@@ -38,7 +38,7 @@ def test_an_unchanged_part_is_still_exported():
 
 
 def test_a_part_only_moved_in_the_assembly_keeps_its_place_on_the_bed():
-    # the solid moved in the STEP but kept its shape (viewfinder-var-1 in 3bfa478):
+    # the solid moved in the STEP but kept its shape (viewfinder-var-1 in 3ce9419):
     # the written mesh must land where the old one was, not follow the move
     old = lumpy_part()
     new = old.copy()
